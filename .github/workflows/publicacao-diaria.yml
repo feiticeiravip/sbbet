@@ -24,24 +24,16 @@ jobs:
       - name: Gerar página e sitemap
         shell: bash
         run: |
-          python3 - <<'PYTHON'
-          import html
-          import json
-          import re
-          from pathlib import Path
-          from datetime import datetime
-          from zoneinfo import ZoneInfo
-          from xml.etree import ElementTree as ET
-          
-          BASE = 'https://superbancasbet.com.br'
-          OUT = Path('informacoes')
-          STATE = OUT / 'publicacoes.json'
-          TODAY = datetime.now(ZoneInfo('America/Sao_Paulo')).date().isoformat()
-          
-          # Fila editorial: acrescente artigos originais e revise antes de publicar.
-          ARTIGOS = [
-              ('identificar-links-suspeitos', 'Como identificar links suspeitos',
-               'Aprenda a conferir endereços antes de abrir links recebidos por mensagem.', [
-                ('Leia o endereço inteiro', 'Compare o domínio com o endereço que você conhece. Observe letras trocadas, hífens extras e extensões inesperadas. Um subdomínio pode parecer familiar, mas o domínio principal ser completamente diferente.'),
-                ('Não confie apenas na aparência', 'Uma página pode copiar cores, nomes e ícones de outra. O cadeado do navegador indica uma conexão criptografada, mas não comprova que o responsável pelo site é confiável.'),
-                ('Confirme por outro canal', 'Em caso de dúvida, digite o endereço já conhecido no navegador em vez de seguir a mensagem. Nunca informe senha ou código de verificação para confirmar a autenticidade de um link.')]),
+          python3 .github/gerar-informacoes.py
+      - name: Salvar e publicar
+        shell: bash
+        run: |
+          git add -- informacoes/
+          if git diff --cached --quiet; then
+            echo "Nenhuma nova publicação."
+            exit 0
+          fi
+          git config user.name "Publicador de informações"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Publicar guia diário de informações"
+          git push origin HEAD
