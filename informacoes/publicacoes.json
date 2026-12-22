@@ -10,5 +10,11 @@
     "title": "Como proteger suas senhas na internet",
     "description": "Boas práticas para manter suas contas digitais mais seguras.",
     "date": "2026-12-21"
+  },
+  {
+    "slug": "limpar-cache-navegador",
+    "title": "Quando limpar o cache do navegador",
+    "description": "Entenda o cache e saiba como resolver problemas comuns de carregamento.",
+    "date": "2026-12-22"
   }
 ]
