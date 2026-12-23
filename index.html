@@ -1,274 +1,344 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Super Bancas | Plataforma e suporte</title>
+  <meta name="description" content="Super Bancas: acesso à plataforma integrada, informações de utilização e orientações de atendimento pelo WhatsApp.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#13120f">
+  <link rel="canonical" href="https://superbancasbet.com.br/">
+  <link rel="icon" type="image/webp" href="logosb.webp">
 
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <!-- Compartilhamento -->
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Super Bancas">
+  <meta property="og:title" content="Super Bancas | Plataforma e suporte">
+  <meta property="og:description" content="Acesso à plataforma integrada e orientações para utilizar o site.">
+  <meta property="og:url" content="https://superbancasbet.com.br/">
+  <meta property="og:image" content="https://superbancasbet.com.br/superbancas.webp">
+  <meta property="og:image:alt" content="Super Bancas">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Super Bancas | Plataforma e suporte">
+  <meta name="twitter:description" content="Acesso à plataforma e suporte da Super Bancas.">
+  <meta name="twitter:image" content="https://superbancasbet.com.br/superbancas.webp">
 
-<title>Super Bancas</title>
+  <!-- Dados estruturados: descrevem esta página, sem avaliações ou alegações fictícias. -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://superbancasbet.com.br/#website",
+        "name": "Super Bancas",
+        "alternateName": "SuperBancas",
+        "url": "https://superbancasbet.com.br/",
+        "inLanguage": "pt-BR"
+      },
+      {
+        "@type": "WebPage",
+        "@id": "https://superbancasbet.com.br/#webpage",
+        "url": "https://superbancasbet.com.br/",
+        "name": "Super Bancas | Plataforma e suporte",
+        "description": "Página com acesso integrado à plataforma, informações de utilização e contato de suporte.",
+        "isPartOf": {"@id": "https://superbancasbet.com.br/#website"},
+        "inLanguage": "pt-BR"
+      }
+    ]
+  }
+  </script>
 
-<!-- SEO -->
-<meta name="description" content="Super Bancas - Plataforma online moderna com acesso rápido e suporte via WhatsApp.">
-<meta name="keywords" content="super bancas, superbancas, superbancasbet, superbancasbet.com.br, jogos online">
-<meta name="robots" content="index, follow">
-<meta name="author" content="Super Bancas">
-<meta name="theme-color" content="#000000">
-
-<link rel="canonical" href="https://superbancasbet.com.br/">
-
-<!-- Open Graph -->
-<meta property="og:title" content="Super Bancas">
-<meta property="og:description" content="Acesse agora a plataforma Super Bancas.">
-<meta property="og:type" content="website">
-<meta property="og:url" content="https://superbancasbet.com.br/">
-<meta property="og:image" content="https://superbancasbet.com.br/superbancas.webp">
-
-<!-- Twitter -->
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Super Bancas">
-<meta name="twitter:description" content="Acesse agora a plataforma Super Bancas.">
-<meta name="twitter:image" content="https://superbancasbet.com.br/superbancas.webp">
-
-<!-- Favicon -->
-<link rel="icon" type="image/webp" href="logosb.webp">
-
-<!-- SEO JSON -->
-<script type="application/ld+json">
-{
-  "@context":"https://schema.org",
-  "@type":"Organization",
-  "name":"Super Bancas",
-  "url":"https://superbancasbet.com.br",
-  "logo":"https://superbancasbet.com.br/logosb.webp"
-}
-</script>
-
-<style>
-
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
-}
-
-html,
-body{
-    width:100%;
-    height:100%;
-    background:#000;
-    overflow:hidden;
-    font-family:Arial,sans-serif;
-}
-
-/* APP */
-
-.app{
-    position:fixed;
-    inset:0;
-    width:100%;
-    height:100%;
-    overflow:hidden;
-}
-
-/* IFRAME */
-
-iframe{
-    position:fixed;
-    inset:0;
-    width:100%;
-    height:100%;
-    border:none;
-    background:#000;
-    overflow:auto;
-    -webkit-overflow-scrolling:touch;
-    touch-action:auto;
-}
-
-/* WHATSAPP */
-
-.whatsapp-btn{
-    position:fixed;
-    right:14px;
-    bottom:14px;
-    width:48px;
-    height:48px;
-    border-radius:50%;
-    background:#25D366;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    z-index:999999;
-    text-decoration:none;
-    box-shadow:0 0 18px rgba(37,211,102,0.4);
-}
-
-.whatsapp-btn svg{
-    width:24px;
-    height:24px;
-    fill:#fff;
-}
-
-/* POPUP */
-
-.popup-overlay{
-    position:fixed;
-    inset:0;
-    background:rgba(0,0,0,0.85);
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    z-index:9999999;
-    padding:15px;
-}
-
-.popup-box{
-    width:100%;
-    max-width:900px;
-    position:relative;
-}
-
-.popup-box img{
-    width:100%;
-    display:block;
-    border-radius:16px;
-}
-
-.close-popup{
-    position:absolute;
-    top:-12px;
-    right:-12px;
-    width:40px;
-    height:40px;
-    border-radius:50%;
-    border:none;
-    background:#000;
-    color:#fff;
-    font-size:24px;
-    font-weight:bold;
-    cursor:pointer;
-    border:2px solid #fff;
-}
-
-/* MOBILE */
-
-@media (max-width:768px){
-
-    html,
-    body{
-        width:100%;
-        height:100%;
-        overflow:hidden;
-        overscroll-behavior:none;
-        position:fixed;
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg:#10110e;
+      --surface:#191b16;
+      --stroke:#33362a;
+      --gold:#efce85;
+      --muted:#c6c7bb;
+      --text:#f8f6ef;
+      font-family:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
     }
-
-    .app{
-        width:100%;
-        height:100%;
-        position:fixed;
-        inset:0;
+    * {box-sizing:border-box}
+    html {margin:0;width:100%;height:100%;overflow:hidden;background:var(--bg)}
+    body {margin:0;width:100%;height:100%;background:var(--bg);color:var(--text);line-height:1.65;overflow:hidden}
+    a {color:inherit;text-decoration:none}
+    a:focus-visible,summary:focus-visible {outline:3px solid var(--gold);outline-offset:4px}
+    h1,h2,h3,p {margin:0}
+    h1,h2,h3 {line-height:1.22;letter-spacing:-.025em}
+    h1 {font-size:clamp(1.9rem,4vw,3.3rem);color:var(--gold)}
+    h2 {font-size:clamp(1.4rem,2.5vw,1.9rem)}
+    h3 {font-size:1.05rem}
+    p {color:var(--muted)}
+    .app-screen {
+      position:fixed;
+      inset:0;
+      width:100%;
+      height:100vh;
+      height:100dvh;
+      overflow:hidden;
+      background:#000;
     }
-
-    iframe{
-        width:100%;
-        height:100%;
-        min-height:100%;
-        overflow:auto;
-        -webkit-overflow-scrolling:touch;
-        touch-action:auto;
+    .app-screen iframe {
+      position:absolute;
+      inset:0;
+      display:block;
+      width:100%;
+      height:100%;
+      border:0;
+      background:#000;
     }
-
-    .whatsapp-btn{
-        width:46px;
-        height:46px;
-        right:12px;
-        bottom:12px;
+    .info-disclosure {
+      position:fixed;
+      left:max(12px, env(safe-area-inset-left));
+      bottom:calc(68px + env(safe-area-inset-bottom));
+      z-index:30;
+      padding:0;
+      margin:0;
+      border:0;
+      border-radius:0;
+      background:transparent;
     }
-
-    .whatsapp-btn svg{
-        width:22px;
-        height:22px;
+    .info-disclosure > summary {
+      display:flex;
+      align-items:center;
+      justify-content:center;
+      gap:7px;
+      width:fit-content;
+      cursor:pointer;
+      list-style:none;
+      padding:8px 12px;
+      border:1px solid #806a39;
+      border-radius:999px;
+      background:#171810ee;
+      color:var(--gold);
+      font-size:.78rem;
+      font-weight:750;
+      line-height:1.3;
+      box-shadow:0 4px 16px #0008;
     }
-
-}
-
-</style>
-
+    .info-disclosure > summary::-webkit-details-marker {display:none}
+    .info-disclosure > summary::after {content:none}
+    .info-disclosure .label-open {display:none}
+    .info-disclosure[open] {
+      inset:0;
+      width:100%;
+      height:100vh;
+      height:100dvh;
+      display:block;
+      background:var(--bg);
+      overflow:hidden;
+    }
+    .info-disclosure[open] > summary {
+      height:calc(58px + env(safe-area-inset-top));
+      justify-content:space-between;
+      width:100%;
+      padding:env(safe-area-inset-top) max(20px,env(safe-area-inset-right)) 0 max(20px,env(safe-area-inset-left));
+      border:0;
+      border-bottom:1px solid var(--stroke);
+      border-radius:0;
+      box-shadow:none;
+      font-size:.95rem;
+    }
+    .info-disclosure[open] .label-closed {display:none}
+    .info-disclosure[open] .label-open {display:inline}
+    .info-disclosure[open] > summary::after {content:"×";font-size:1.5rem}
+    .info-disclosure:not([open]) > .info-page {display:none}
+    .wrap {width:min(970px,calc(100% - 40px));margin-inline:auto}
+    .info-page {
+      position:absolute;
+      inset:calc(58px + env(safe-area-inset-top)) 0 0;
+      overflow-y:auto;
+      overscroll-behavior:contain;
+      -webkit-overflow-scrolling:touch;
+      background:radial-gradient(ellipse at 90% 0%,#b79a4220,transparent 48%),var(--bg);
+      padding:32px 0 max(28px,env(safe-area-inset-bottom));
+    }
+    .intro {display:grid;gap:16px;padding-bottom:28px}
+    .intro p {max-width:760px;font-size:1.03rem}
+    .brand-line {display:flex;gap:12px;align-items:center;font-size:.9rem;font-weight:650;color:var(--muted)}
+    .brand-line img {display:block;width:44px;height:44px;object-fit:contain;border-radius:10px;background:var(--surface);border:1px solid var(--stroke)}
+    .contact-link {
+      display:inline-flex;
+      align-items:center;
+      justify-content:center;
+      min-height:44px;
+      padding:10px 16px;
+      border-radius:10px;
+      background:var(--gold);
+      color:#18160e;
+      font-weight:750;
+      font-size:.9rem;
+      justify-self:start;
+    }
+    .contact-link:hover {background:#ffdfa1}
+    .content-section {border-top:1px solid var(--stroke);padding:28px 0;display:grid;gap:16px}
+    .content-section h2 {color:var(--text)}
+    .content-section h3 {color:var(--gold)}
+    .content-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+    .topic {display:grid;gap:8px;align-content:start;padding:19px;background:var(--surface);border:1px solid var(--stroke);border-radius:13px}
+    .topic p {font-size:.94rem}
+    .inline-link {color:var(--gold);text-decoration:underline;text-underline-offset:3px;overflow-wrap:anywhere}
+    .faq {display:grid;gap:9px}
+    details {background:var(--surface);border:1px solid var(--stroke);border-radius:11px;padding:14px 16px}
+    summary {cursor:pointer;color:var(--text);font-weight:700;display:flex;justify-content:space-between;gap:12px;align-items:center;list-style:none}
+    summary::-webkit-details-marker {display:none}
+    summary::after {content:"+";color:var(--gold);font-size:1.4rem;line-height:1}
+    details[open] summary::after {content:"−"}
+    details p {padding-top:10px;font-size:.92rem}
+    .notice {display:flex;gap:14px;align-items:flex-start;padding:18px;border:1px solid var(--stroke);border-radius:13px;background:var(--surface)}
+    .age {display:grid;place-items:center;width:42px;height:42px;flex-shrink:0;border:1px solid #a88a48;color:var(--gold);border-radius:50%;font-weight:800}
+    .notice h2 {font-size:1.1rem;margin-bottom:6px}
+    .notice p {font-size:.88rem}
+    footer {margin-top:24px;padding:20px 0 10px;border-top:1px solid var(--stroke);font-size:.85rem;color:var(--muted)}
+    .footer-row {display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;padding-right:45px}
+    .footer-row a {color:var(--gold)}
+    .whatsapp-float {position:fixed;right:max(14px,env(safe-area-inset-right));bottom:max(14px,env(safe-area-inset-bottom));z-index:20;width:48px;height:48px;display:grid;place-items:center;border-radius:50%;color:#fff;background:#25d366;box-shadow:0 5px 20px #0007}
+    .whatsapp-float svg {width:25px;height:25px;fill:currentColor}
+    @media(max-width:600px) {
+      .wrap {width:calc(100% - 32px)}
+      .info-disclosure:not([open]) > summary {font-size:.74rem;padding:8px 10px}
+      .info-page {padding:30px 0}
+      .intro p {font-size:.96rem}
+      .content-section {padding:24px 0}
+      .content-grid {grid-template-columns:1fr;gap:10px}
+      .topic {padding:16px}
+      .notice {padding:14px;gap:10px}
+    }
+    @media(prefers-reduced-motion:reduce) {html {scroll-behavior:auto}}
+  </style>
 </head>
 <body>
-
-<!-- POPUP -->
-
-<div class="popup-overlay" id="popup">
-
-    <div class="popup-box">
-
-        <button class="close-popup" onclick="fecharPopup()">×</button>
-
-        <img src="superbancas.webp" alt="Super Bancas">
-
-    </div>
-
-</div>
-
-<!-- SITE -->
-
-<div class="app">
-
-    <iframe
+  <main>
+    <!-- Primeira tela: plataforma integrada, sem cabeçalho ou cards de resultados. -->
+    <div class="app-screen" id="plataforma">
+      <iframe
         src="https://app.superbancas.club/pr/1hROl7pY"
-        title="Super Bancas"
-
-        allow="
-        accelerometer;
-        autoplay;
-        camera;
-        clipboard-read;
-        clipboard-write;
-        display-capture;
-        encrypted-media;
-        fullscreen;
-        geolocation;
-        gyroscope;
-        microphone;
-        midi;
-        payment;
-        picture-in-picture;
-        publickey-credentials-get;
-        screen-wake-lock;
-        usb;
-        web-share;
-        xr-spatial-tracking
-        "
-
+        title="Plataforma Super Bancas"
+        allow="clipboard-write; fullscreen; payment"
         allowfullscreen
         loading="eager"
         referrerpolicy="strict-origin-when-cross-origin">
-    </iframe>
+        Seu navegador não oferece suporte à visualização integrada.
+      </iframe>
+    </div>
 
-</div>
+    <!-- Painel fechado por padrão: o visitante abre e fecha pelo botão. -->
+    <details class="info-disclosure" id="informacoes">
+      <summary>
+        <span class="label-closed">Informações do site</span>
+        <span class="label-open">Voltar à plataforma</span>
+      </summary>
+      <div class="info-page" tabindex="0" aria-label="Informações sobre a Super Bancas">
+      <div class="wrap">
+        <header class="intro">
+          <div class="brand-line">
+            <img src="logosb.webp" alt="" width="44" height="44" onerror="this.remove()">
+            superbancasbet.com.br
+          </div>
+          <h1>Super Bancas: acesso à plataforma e suporte</h1>
+          <p>A página superbancasbet.com.br reúne o acesso integrado à Super Bancas, informações úteis sobre o funcionamento da interface e um canal de contato para dúvidas relacionadas à navegação.</p>
+        </header>
 
-<!-- WHATSAPP -->
+        <section class="content-section" aria-labelledby="sobre">
+          <h2 id="sobre">Como funciona o acesso à Super Bancas?</h2>
+          <p>A plataforma é apresentada diretamente na primeira tela por meio de uma janela incorporada. Este site e o serviço exibido nessa janela utilizam endereços diferentes: a página de acesso está em superbancasbet.com.br e o conteúdo integrado é carregado de app.superbancas.club.</p>
+          <div class="content-grid">
+            <article class="topic">
+              <h3>Acesso em diferentes dispositivos</h3>
+              <p>O painel acompanha o tamanho da tela do celular ou do computador. Use um navegador atualizado para evitar incompatibilidades com o conteúdo externo.</p>
+            </article>
+            <article class="topic">
+              <h3>Quando o painel não carregar</h3>
+              <p>Confira sua conexão e recarregue a página. Se a visualização integrada continuar indisponível, você pode <a class="inline-link" href="https://app.superbancas.club/pr/1hROl7pY" target="_blank" rel="sponsored nofollow noopener noreferrer">abrir a plataforma em uma nova aba</a>.</p>
+            </article>
+          </div>
+        </section>
 
-<a
-href="https://wa.me/5583993370071"
-target="_blank"
-class="whatsapp-btn"
-aria-label="WhatsApp">
+        <section class="content-section" aria-labelledby="seguranca">
+          <h2 id="seguranca">Cuidados com seus dados e sua conta</h2>
+          <div class="content-grid">
+            <article class="topic">
+              <h3>Verifique o endereço</h3>
+              <p>Antes de inserir dados pessoais, confirme se você está no endereço que pretendia utilizar e consulte as políticas e condições do serviço externo.</p>
+            </article>
+            <article class="topic">
+              <h3>Proteja suas informações</h3>
+              <p>Não envie senhas, códigos de confirmação ou informações bancárias por mensagens. Use somente os canais de atendimento que você reconhece.</p>
+            </article>
+          </div>
+        </section>
 
-<svg viewBox="0 0 32 32">
-<path d="M16.04 3C8.84 3 3 8.74 3 15.82c0 2.5.74 4.94 2.13 7.03L3 29l6.36-2.08a13.2 13.2 0 0 0 6.68 1.8h.01C23.2 28.72 29 22.98 29 15.9 29 8.74 23.2 3 16.04 3zm0 23.43c-2.02 0-4-.54-5.74-1.57l-.41-.24-3.77 1.23 1.24-3.66-.27-.42a10.37 10.37 0 0 1-1.6-5.55c0-5.74 4.73-10.4 10.55-10.4 5.8 0 10.53 4.66 10.53 10.4 0 5.75-4.72 10.41-10.53 10.41zm5.78-7.82c-.31-.15-1.84-.9-2.13-1-.28-.1-.48-.15-.68.15-.2.3-.78 1-.95 1.2-.18.2-.35.22-.66.08-.3-.15-1.26-.46-2.4-1.47-.89-.78-1.5-1.74-1.68-2.04-.18-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.18.2-.3.3-.5.1-.2.05-.38-.03-.53-.08-.15-.68-1.62-.93-2.22-.24-.58-.49-.5-.68-.5h-.58c-.2 0-.52.08-.8.38-.27.3-1.05 1.02-1.05 2.49 0 1.47 1.08 2.89 1.23 3.09.15.2 2.13 3.34 5.26 4.55.74.32 1.33.5 1.78.64.75.24 1.44.2 1.98.12.6-.09 1.84-.75 2.1-1.47.26-.72.26-1.33.18-1.46-.08-.13-.28-.2-.58-.35z"/>
-</svg>
+        <section class="content-section" aria-labelledby="suporte">
+          <h2 id="suporte">Suporte Super Bancas pelo WhatsApp</h2>
+          <p>Se tiver uma dúvida sobre acesso ou uma dificuldade de carregamento, utilize o contato apresentado neste site. Informe qual dispositivo você está utilizando e descreva o problema sem compartilhar informações confidenciais.</p>
+          <a class="contact-link" href="https://wa.me/5583993370071" target="_blank" rel="noopener noreferrer">Conversar pelo WhatsApp</a>
+        </section>
 
-</a>
+        <section class="content-section" aria-labelledby="duvidas">
+          <h2 id="duvidas">Perguntas frequentes</h2>
+          <div class="faq">
+            <details>
+              <summary><h3>Preciso instalar um aplicativo para acessar esta página?</h3></summary>
+              <p>Não é necessário instalar um aplicativo para abrir este endereço. A página apresenta a interface integrada diretamente no navegador.</p>
+            </details>
+            <details>
+              <summary><h3>Por que aparece uma tela em branco?</h3></summary>
+              <p>Uma falha de rede, restrições do navegador ou indisponibilidade do domínio externo podem impedir a exibição. Tente atualizar a página ou conferir se o serviço está disponível.</p>
+            </details>
+            <details>
+              <summary><h3>Como volto ao painel da Super Bancas?</h3></summary>
+              <p>Selecione Voltar à plataforma para retornar ao início desta página, onde está o painel integrado.</p>
+            </details>
+          </div>
+        </section>
 
-<script>
+        <aside class="notice" aria-labelledby="responsavel">
+          <span class="age" aria-label="Maiores de 18 anos">18+</span>
+          <div>
+            <h2 id="responsavel">Uso responsável</h2>
+            <p>Conteúdo relacionado a apostas destinado exclusivamente a adultos. Apostas envolvem risco de perda financeira. Consulte as condições aplicáveis e não utilize serviços que não estejam autorizados em sua região.</p>
+          </div>
+        </aside>
+      </div>
+      <footer>
+        <div class="wrap footer-row">
+          <span>Super Bancas · superbancasbet.com.br</span>
+        </div>
+      </footer>
+      </div>
+    </details>
+  </main>
 
-function fecharPopup(){
-    document.getElementById('popup').style.display = 'none';
-}
+  <a href="https://wa.me/5583993370071" target="_blank" rel="noopener noreferrer" class="whatsapp-float" aria-label="Contato pelo WhatsApp">
+    <svg viewBox="0 0 32 32" aria-hidden="true" focusable="false">
+      <path d="M16.04 3C8.84 3 3 8.74 3 15.82c0 2.5.74 4.94 2.13 7.03L3 29l6.36-2.08a13.2 13.2 0 0 0 6.68 1.8h.01C23.2 28.72 29 22.98 29 15.9 29 8.74 23.2 3 16.04 3zm0 23.43c-2.02 0-4-.54-5.74-1.57l-.41-.24-3.77 1.23 1.24-3.66-.27-.42a10.37 10.37 0 0 1-1.6-5.55c0-5.74 4.73-10.4 10.55-10.4 5.8 0 10.53 4.66 10.53 10.4 0 5.75-4.72 10.41-10.53 10.41zm5.78-7.82c-.31-.15-1.84-.9-2.13-1-.28-.1-.48-.15-.68.15-.2.3-.78 1.2-.95 1.4-.18.2-.35.22-.66.08-.3-.15-1.26-.46-2.4-1.47-.89-.78-1.5-1.74-1.68-2.04-.18-.3-.02-.46.13-.61.16-.19.33-.36.48-.55.16-.18.22-.31.33-.51.1-.21.05-.38-.03-.53-.08-.15-.68-1.62-.93-2.22-.24-.58-.49-.5-.68-.5h-.58c-.2 0-.52.08-.8.38-.27.3-1.05 1.02-1.05 2.49 0 1.47 1.15 2.89 1.3 3.09.15.2 2.13 3.34 5.26 4.55.74.32 1.33.5 1.78.64.75.24 1.42.2 1.95.13.59-.09 1.84-.75 2.1-1.47.26-.72.26-1.33.18-1.46-.08-.13-.28-.2-.58-.35z"/>
+    </svg>
+  </a>
 
-</script>
+  <script>
+    (() => {
+      const panel = document.getElementById("informacoes");
+      const platform = document.getElementById("plataforma");
+      const whatsapp = document.querySelector(".whatsapp-float");
+      const summary = panel.querySelector("summary");
+      const info = panel.querySelector(".info-page");
 
+      panel.addEventListener("toggle", () => {
+        platform.inert = panel.open;
+        whatsapp.inert = panel.open;
+        if (panel.open) info.scrollTop = 0;
+      });
+
+      document.addEventListener("keydown", (event) => {
+        if (event.key === "Escape" && panel.open) {
+          panel.open = false;
+          summary.focus();
+        }
+      });
+    })();
+  </script>
 </body>
 </html>
