@@ -28,5 +28,11 @@
     "title": "Por que manter o navegador atualizado",
     "description": "Saiba por que as atualizações são importantes para segurança e compatibilidade.",
     "date": "2026-12-24"
+  },
+  {
+    "slug": "privacidade-cookies",
+    "title": "Entenda cookies e privacidade digital",
+    "description": "Conheça a diferença entre cookies de sessão e preferências de navegação.",
+    "date": "2026-12-25"
   }
 ]
