@@ -34,5 +34,11 @@
     "title": "Entenda cookies e privacidade digital",
     "description": "Conheça a diferença entre cookies de sessão e preferências de navegação.",
     "date": "2026-12-25"
+  },
+  {
+    "slug": "pagina-nao-carrega",
+    "title": "O que fazer quando uma página não carrega",
+    "description": "Um roteiro simples para diagnosticar falhas de conexão ou navegador.",
+    "date": "2026-12-26"
   }
 ]
