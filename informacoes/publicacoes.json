@@ -40,5 +40,11 @@
     "title": "O que fazer quando uma página não carrega",
     "description": "Um roteiro simples para diagnosticar falhas de conexão ou navegador.",
     "date": "2026-12-26"
+  },
+  {
+    "slug": "permissoes-navegador",
+    "title": "Como controlar permissões do navegador",
+    "description": "Aprenda a revisar acesso a câmera, localização e notificações.",
+    "date": "2026-12-27"
   }
 ]
