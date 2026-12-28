@@ -46,5 +46,11 @@
     "title": "Como controlar permissões do navegador",
     "description": "Aprenda a revisar acesso a câmera, localização e notificações.",
     "date": "2026-12-27"
+  },
+  {
+    "slug": "conta-comprometida",
+    "title": "Primeiras medidas se uma conta for comprometida",
+    "description": "Passos gerais para recuperar o controle de uma conta digital.",
+    "date": "2026-12-28"
   }
 ]
