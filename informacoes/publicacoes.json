@@ -52,5 +52,11 @@
     "title": "Primeiras medidas se uma conta for comprometida",
     "description": "Passos gerais para recuperar o controle de uma conta digital.",
     "date": "2026-12-28"
+  },
+  {
+    "slug": "seguranca-wifi",
+    "title": "Cuidados ao usar redes Wi-Fi públicas",
+    "description": "Veja como reduzir riscos de privacidade em conexões compartilhadas.",
+    "date": "2026-12-29"
   }
 ]
